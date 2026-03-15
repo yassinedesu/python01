@@ -40,7 +40,8 @@ class Tree(Plant):
         self.trunk_diameter = trunk_diameter
 
     def produce_shade(self):
-        print(f"{self.name} provides {self.trunk_diameter} square meters of shade\n")
+        print(f"{self.name} provides", end=" ")
+        print(f"{self.trunk_diameter} square meters of shade\n")
 
 
 class Vegetable(Plant):
@@ -67,27 +68,23 @@ potato = Vegetable("Potato", 12, 36, "summer", "vitamin C")
 
 print("=== Garden Plant Types ===\n")
 
-print(f"{rose.name} (Flower): {rose.height}cm, {rose.age} days, {rose.color} color")
+print(f"{rose.name} (Flower): {rose.height}cm,", end=" ")
+print(f"{rose.age} days, {rose.color} color")
 rose.bloom()
-print(
-    f"{jasmine.name} (Flower): {jasmine.height}cm, {jasmine.age} days, {jasmine.color} color"
-)
+print(f"{jasmine.name} (Flower): {jasmine.height}cm,", end=" ")
+print(f"{jasmine.age} days, {jasmine.color} color")
 jasmine.bloom()
 
-print(
-    f"{oak.name} (Tree): {oak.height}cm, {oak.age} days, {oak.trunk_diameter}cm diameter"
-)
+print(f"{oak.name} (Tree): {oak.height}cm,", end=" ")
+print(f"{oak.age} days, {oak.trunk_diameter}cm diameter")
 oak.produce_shade()
-print(
-    f"{coconut.name} (Tree): {coconut.height}cm, {coconut.age} days, {coconut.trunk_diameter}cm diameter"
-)
+print(f"{coconut.name} (Tree): {coconut.height}cm,", end=" ")
+print(f"{coconut.age} days, {coconut.trunk_diameter}cm diameter")
 coconut.produce_shade()
 
-print(
-    f"{tomato.name} (Vegetable): {tomato.height}cm, {tomato.age} days, {tomato.harvest_season} harvest"
-)
+print(f"{tomato.name} (Vegetable): {tomato.height}cm,", end="")
+print(f"{tomato.age} days, {tomato.harvest_season} harvest")
 print(f"{tomato.name} is rich in {tomato.nutritional_value}\n")
-print(
-    f"{potato.name} (Vegetable): {potato.height}cm, {potato.age} days, {potato.harvest_season} harvest"
-)
+print(f"{potato.name} (Vegetable): {potato.height}cm,", end=" ")
+print(f"{potato.age} days, {potato.harvest_season} harvest")
 print(f"{potato.name} is rich in {potato.nutritional_value}")

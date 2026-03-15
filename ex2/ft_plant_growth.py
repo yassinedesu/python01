@@ -19,7 +19,7 @@ class Plant:
         """
         self.name = name
         self.height = height
-        self.age = age
+        self.days = age
 
     def grow(self):
         """
@@ -27,17 +27,17 @@ class Plant:
         """
         self.height += 1
 
-    def agee(self):
+    def age(self):
         """
         Simulate the plant aging by increasing its age by 1 day.
         """
-        self.age += 1
+        self.days += 1
 
     def get_info(self):
         """
         Print the plant's information in a formatted way.
         """
-        print(f"{self.name}: {self.height}cm, {self.age} days old")
+        print(f"{self.name}: {self.height}cm, {self.days} days old")
 
 
 rose = Plant("Rose", 25, 30)
@@ -46,7 +46,7 @@ print("=== Day 1 ===")
 rose.get_info()
 for i in range(6):
     rose.grow()
-    rose.agee()
+    rose.age()
 print("=== Day 7 ===")
 current = rose.height
 rose.get_info()

@@ -8,6 +8,7 @@ class SecurePlant:
         self.name = name
         self.__height = 0
         self.__age = 0
+        print(f"Plant created: {self.name}")
         self.set_height(height)
         self.set_age(age)
 
@@ -43,10 +44,8 @@ class SecurePlant:
         """
         Print the plant's information in a formatted way.
         """
-        print(f"Plant created: {self.name}")
-        self.get_height()
-        self.get_age()
-        print(f"\nCurrent plant: {self.name} ({self.__height}cm, {self.__age} days)")
+        print(f"\nCurrent plant: {self.name}", end=" ")
+        print(f"({self.__height}cm, {self.__age} days)", end=" ")
 
 
 if __name__ == "__main__":
