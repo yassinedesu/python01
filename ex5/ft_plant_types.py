@@ -82,7 +82,7 @@ print(f"{coconut.name} (Tree): {coconut.height}cm,", end=" ")
 print(f"{coconut.age} days, {coconut.trunk_diameter}cm diameter")
 coconut.produce_shade()
 
-print(f"{tomato.name} (Vegetable): {tomato.height}cm,", end="")
+print(f"{tomato.name} (Vegetable): {tomato.height}cm,", end=" ")
 print(f"{tomato.age} days, {tomato.harvest_season} harvest")
 print(f"{tomato.name} is rich in {tomato.nutritional_value}\n")
 print(f"{potato.name} (Vegetable): {potato.height}cm,", end=" ")
